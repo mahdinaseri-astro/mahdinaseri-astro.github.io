@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://mahdinaseri-astro.github.io/sitemap.xml
